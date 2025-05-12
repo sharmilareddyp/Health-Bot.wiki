@@ -68,6 +68,6 @@ This section outlines the full cloud deployment of HealthBot using AWS services 
 
 ## Access Example
 
-- **Frontend (Amplify)**: `https://main.d2xxyz123.amplifyapp.com`
-- **Backend (EC2)**: `http://3.128.33.43:5000`
+- **Frontend (Amplify)**: [`https://main.d2xxyz123.amplifyapp.com`](https://master.d1r0r6cdqohl.amplifyapp.com/)
+- **Backend (EC2)**: `hhttp://3.128.33.43/`
 
